@@ -22,10 +22,10 @@ public class FunctionPractice : MonoBehaviour
     [ContextMenu("메서드")]
     void UseMethods()
     {
-        Monster slime = new Monster();
+        Monster slime = new Monster("슬라임", 30 ,5 );
         slime.name = "슬라임";
         slime.hp = 30;
-        Monster goblin = new Monster();
+        Monster goblin = new Monster("고블린", 30 ,5);
         goblin.hp = 50;
 
         slime.TakeDamage(45);

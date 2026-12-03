@@ -318,6 +318,50 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BattleLog
   damages: b0040000ac0d000020030000e02e0000ac0d0000b6030000
   criticalLine: 3000
+--- !u!1 &408008154
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 408008155}
+  - component: {fileID: 408008156}
+  m_Layer: 0
+  m_Name: 13
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &408008155
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 408008154}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.89897, y: 0, z: 5.89765}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &408008156
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 408008154}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e60b096f5dd7694babe48de93f08a63, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DelayLog
 --- !u!1 &711672651
 GameObject:
   m_ObjectHideFlags: 0
@@ -722,3 +766,4 @@ SceneRoots:
   - {fileID: 1994065303}
   - {fileID: 247403873}
   - {fileID: 1756754316}
+  - {fileID: 408008155}

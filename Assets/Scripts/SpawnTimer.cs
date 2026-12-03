@@ -1,0 +1,21 @@
+using UnityEngine;
+
+public class SpawnTimer : MonoBehaviour
+{
+    public float interval = 2f;
+    float timer = 0f;
+    int count = 0;
+
+    void Update()
+    {
+        timer += Time.deltaTime;
+        if (timer >= interval)
+        {
+            timer -= interval;
+            count++;
+            Debug.Log("½ºÆù " + count);
+        }
+    }
+
+
+}
